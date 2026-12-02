@@ -9,6 +9,7 @@ Ce plugin **ne fonctionne pas** avec le PhotoCraft Companion d'origine (v2.2.6 s
 - Sans ce Companion modifié, le plugin ne sera pas reconnu et l'exécution échouera.
 
 ---
+<img width="1254" height="1254" alt="PhotoCraft _ puissance IA, liberté créative" src="https://github.com/user-attachments/assets/088089cd-6db3-47e9-af65-a11cd4be606d" />
 
 **English:**
 Restore and enhance faces in portraits and group photos using GFPGAN v1.4. The plugin detects faces with YuNet, aligns them by five landmarks, runs local ONNX inference, and blends the restored result back into the original layer. Supports multiple faces, all faces in the image, and faces inside the current selection.
