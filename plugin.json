@@ -1,0 +1,56 @@
+{
+  "id": "ai.photocraft.plugins.face_restoration",
+  "name": "AI Face Restoration (GFPGAN)",
+  "version": "1.0.0",
+  "description": "Restore and enhance faces in photos with GFPGAN v1.4 using YuNet face detection and landmark alignment. Runs locally through PhotoCraft's native AI engine.",
+  "author": "PhotoCraft Community",
+  "plugin_type": "native_ai",
+  "action_id": "plugin:face_restoration",
+  "icon": "icon.svg",
+  "input": "active_layer",
+  "output_mode": "new_layer",
+  "sub_actions": [
+    {
+      "id": "all_faces",
+      "name": "Restore All Faces",
+      "name_ru": "Восстановить все лица",
+      "icon": "icon.svg"
+    },
+    {
+      "id": "single_face",
+      "name": "Restore Largest Face",
+      "name_ru": "Восстановить крупнейшее лицо",
+      "icon": "icon.svg"
+    }
+  ],
+  "ai": {
+    "task": "face_restoration",
+    "face_intensity": 100,
+    "face_all_faces": true,
+    "face_selection_only": false,
+    "face_preview": false,
+    "face_new_layer": true,
+    "execution_provider": "cpu"
+  },
+  "models": [
+    {
+      "role": "face_detector",
+      "name": "yunet-2026may.onnx",
+      "required": true,
+      "size_mb": 1,
+      "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2026may.onnx",
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0"
+    },
+    {
+      "role": "face_restoration",
+      "name": "gfpgan14-fp16.onnx",
+      "required": true,
+      "size_mb": 163,
+      "url": "https://huggingface.co/sidkonduru/gfpgan-v1.4-onnx/resolve/main/gfpgan14-fp16.onnx?download=true",
+      "sha256": "6b12e9428c2a0983b2726604f09c4eec9e2e250370c79946a31b139f9befc1ea"
+    }
+  ],
+  "name_ru": "ИИ Восстановление лиц (GFPGAN)",
+  "description_ru": "Восстановление и улучшение лиц на фотографиях с помощью GFPGAN v1.4, детекции YuNet и выравнивания по ключевым точкам. Выполняется локально через встроенный ИИ-движок PhotoCraft.",
+  "locales": {}
+}
