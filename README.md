@@ -1,5 +1,15 @@
 # AI Face Restoration (GFPGAN)
 
+## ⚠️ PhotoCraft Companion modifié requis (obligatoire)
+
+Ce plugin **ne fonctionne pas** avec le PhotoCraft Companion d'origine (v2.2.6 standard). Vous devez impérativement utiliser le **Companion modifié** qui inclut le support de `AiTask::FaceRestoration`.
+
+- **Dépôt du Companion modifié** : https://github.com/mohvfx/photocraft-companion-ai-plugins
+- **Téléchargement du binaire** : allez dans l'onglet **Releases** du dépôt ci-dessus, ou compilez depuis les sources.
+- Sans ce Companion modifié, le plugin ne sera pas reconnu et l'exécution échouera.
+
+---
+
 **English:**
 Restore and enhance faces in portraits and group photos using GFPGAN v1.4. The plugin detects faces with YuNet, aligns them by five landmarks, runs local ONNX inference, and blends the restored result back into the original layer. Supports multiple faces, all faces in the image, and faces inside the current selection.
 
