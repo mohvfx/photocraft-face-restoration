@@ -7,10 +7,10 @@ Restore and enhance faces in portraits and group photos using GFPGAN v1.4. The p
 - yunet-2026may.onnx: https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2026may.onnx
 - gfpgan14-fp16.onnx: https://huggingface.co/sidkonduru/gfpgan-v1.4-onnx/resolve/main/gfpgan14-fp16.onnx?download=true
 
-**Русский:**
-Восстановление и улучшение лиц на портретах и групповых фотографиях с помощью GFPGAN v1.4. Плагин обнаруживает лица с помощью YuNet, выравнивает их по пяти ключевым точкам, выполняет локальный ONNX-инференс и смешивает результат с исходным слоем. Поддерживает несколько лиц, все лица на изображении и лица внутри текущего выделения.
+**Français:**
+Restaure et améliore les visages sur les portraits et photos de groupe avec GFPGAN v1.4. Le plugin détecte les visages avec YuNet, les aligne sur cinq points de repère, exécute l'inférence ONNX localement et mélange le résultat restauré dans la couche d'origine. Prend en charge plusieurs visages, tous les visages de l'image et les visages dans la sélection actuelle.
 
-## Ссылки на веса модели:
+## Liens vers les poids du modèle:
 - yunet-2026may.onnx: https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2026may.onnx
 - gfpgan14-fp16.onnx: https://huggingface.co/sidkonduru/gfpgan-v1.4-onnx/resolve/main/gfpgan14-fp16.onnx?download=true
 

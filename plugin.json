@@ -13,13 +13,12 @@
     {
       "id": "all_faces",
       "name": "Restore All Faces",
-      "name_ru": "Восстановить все лица",
+
       "icon": "icon.svg"
     },
     {
       "id": "single_face",
       "name": "Restore Largest Face",
-      "name_ru": "Восстановить крупнейшее лицо",
       "icon": "icon.svg"
     }
   ],
@@ -50,7 +49,5 @@
       "sha256": "6b12e9428c2a0983b2726604f09c4eec9e2e250370c79946a31b139f9befc1ea"
     }
   ],
-  "name_ru": "ИИ Восстановление лиц (GFPGAN)",
-  "description_ru": "Восстановление и улучшение лиц на фотографиях с помощью GFPGAN v1.4, детекции YuNet и выравнивания по ключевым точкам. Выполняется локально через встроенный ИИ-движок PhotoCraft.",
   "locales": {}
 }
